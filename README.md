@@ -1,21 +1,12 @@
-![Chen Jiahao — product-minded builder exploring AI systems and software engineering.](assets/profile-header.svg)
+# Jiahao Chen · 陈嘉豪
 
-I’m a management student at **Curtin Singapore**, exploring product thinking, AI systems, and software engineering through small, practical prototypes.
+I build prototypes that make AI outputs easier to check and explain. I’m a management student at Curtin Singapore, working across AI evaluation and product design.
 
-管理学在读，关注产品思维、AI 系统与软件工程，并通过小而实用的原型持续学习。
+## Selected work
 
-## Featured project / 重点项目
-
-### CrossChat
-
-An English-first bilingual concept demo exploring a lightweight conversation flow across familiar messaging apps. The public release includes a static interactive frontend and redacted test screenshots; no live-service connection is included.
-
-一个以英文为主、中英双语呈现的通讯概念演示，探索跨应用的轻量对话流程。公开版本包含静态交互前端与脱敏测试截图，不连接实时服务。
-
-[View the live demo / 查看在线演示](https://qwermhao.github.io/crosschat-demo/) · [Explore the repository / 查看代码仓库](https://github.com/Qwermhao/crosschat-demo)
-
-## Current focus / 当前方向
-
-- **Product thinking / 产品思维** — Turning communication ideas into focused, understandable prototypes. / 把通讯想法转化为聚焦、易懂的原型。
-- **AI systems / AI 系统** — Learning how AI products are designed, evaluated, and improved. / 学习 AI 产品的设计、评估与迭代。
-- **Software engineering / 软件工程** — Building stronger foundations in implementation, testing, and maintenance. / 夯实实现、测试与维护的工程基础。
+| Project | What it does |
+| :--- | :--- |
+| **[Evidence Steward](https://github.com/Qwermhao/evidence-steward)** | A research agent that revises claims when public evidence changes, keeps supported claims intact, and shows both sources when they disagree. |
+| **[SpeakCanvas](https://github.com/Qwermhao/SpeakCanvas)** | Turns spoken explanations into workflows and interactive decision models, with arithmetic you can inspect and assumptions you can change aloud. |
+| **[Peer Reward Verification Audit](https://github.com/Qwermhao/peer-reward-verification-audit)** | A reproducible audit that tests whether peer rewards actually change the answers in a published AI verification system. |
+| **[CrossChat](https://github.com/Qwermhao/crosschat-demo)** | A bilingual, interactive concept for keeping conversations coherent across messaging apps. [Try the demo](https://qwermhao.github.io/crosschat-demo/). |
